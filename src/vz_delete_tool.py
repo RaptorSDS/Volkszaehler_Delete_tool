@@ -249,7 +249,7 @@ class DataDeletionApp:
         # Version and author info
         version_frame = ttk.Frame(main_frame)
         version_frame.pack(fill=tk.X, pady=5)
-        version_label = ttk.Label(version_frame, text=f"v{__version__} | Tobias aka Raptorsds | github.com/raptorsds | Created with Claude | MIT License")
+        version_label = ttk.Label(version_frame, text=f"v{__version__} | Tobias aka Raptorsds | github.com/raptorsds | Created with Claude | PolyForm Noncommercial 1.0.0")
         version_label.pack(side=tk.RIGHT)
 
         # Process log/status messages from the worker thread in the GUI thread
@@ -298,7 +298,7 @@ class DataDeletionApp:
         help_text = f"""
 {APP_NAME} v{__version__}
 By Tobias aka Raptorsds (github.com/raptorsds)
-Created with Claude | MIT License
+Created with Claude | PolyForm Noncommercial 1.0.0 (noncommercial use only, keep the author credit)
 
 This tool helps you delete data points that exceed a specified maximum value.
 
